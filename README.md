@@ -39,7 +39,3 @@ If you see an error about `glutInit`, GLUT is missing. On Ubuntu or Debian, inst
 | P | Pause |
 | R | Restart |
 | Q / Esc | Quit |
-
-## About
-
-Idea and development by [Sara Moni](https://github.com/samia-sara). Made for CSE423 Computer Graphics at BRAC University, Summer 2025.
